@@ -1,0 +1,2261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoFlow - Reciclaje Inteligente del Futuro | Solución Completa de Sostenibilidad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #00FFB2;
+            --secondary: #00C2FF;
+            --dark: #0A0A0A;
+            --card-bg: rgba(20, 20, 35, 0.7);
+            --border: rgba(0, 255, 178, 0.2);
+            --text: #FFFFFF;
+            --text-gray: #A0A0B0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, var(--dark) 0%, #0F0F25 100%);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            backdrop-filter: blur(10px);
+            background: rgba(10, 10, 10, 0.95);
+            border-bottom: 1px solid var(--border);
+            z-index: 1000;
+            padding: 1rem 0;
+            box-shadow: 0 5px 30px rgba(0, 255, 178, 0.1);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--text-gray);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            font-size: 0.9rem;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .btn {
+            padding: 0.8rem 1.8rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--dark);
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 0 20px rgba(0, 255, 178, 0.3);
+            font-size: 0.9rem;
+        }
+
+        .btn:hover {
+            box-shadow: 0 0 40px rgba(0, 255, 178, 0.6);
+            transform: translateY(-2px);
+        }
+
+        /* ===== HERO MEGAEXTENSIVO ===== */
+        .hero {
+            margin-top: 80px;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 3rem 2rem;
+            gap: 3rem;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .hero-content h1 {
+            font-size: 4.2rem;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.1;
+            font-weight: 800;
+        }
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: var(--text-gray);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+            max-width: 700px;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .stat-number {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .stat-label {
+            color: var(--text-gray);
+            font-size: 0.85rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            padding: 1.2rem 2.8rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--dark);
+            border: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            box-shadow: 0 0 30px rgba(0, 255, 178, 0.4);
+            transition: all 0.3s;
+        }
+
+        .btn-primary:hover {
+            box-shadow: 0 0 50px rgba(0, 255, 178, 0.7);
+            transform: translateY(-3px);
+        }
+
+        .btn-secondary {
+            padding: 1.2rem 2.8rem;
+            border: 2px solid var(--primary);
+            background: transparent;
+            color: var(--primary);
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(0, 255, 178, 0.1);
+            box-shadow: 0 0 30px rgba(0, 255, 178, 0.3);
+        }
+
+        .hero-carousel {
+            flex: 1;
+            position: relative;
+            height: 550px;
+        }
+
+        /* ===== CARRUSEL ===== */
+        .carousel {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+            overflow: hidden;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            box-shadow: 0 0 50px rgba(0, 255, 178, 0.15);
+        }
+
+        .carousel-slide {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 0.8s ease-in-out;
+        }
+
+        .carousel-slide.active {
+            opacity: 1;
+        }
+
+        .carousel-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.8) contrast(1.15);
+        }
+
+        .carousel-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(10, 10, 10, 0.95), transparent);
+            padding: 2.5rem;
+            color: var(--text);
+            z-index: 10;
+        }
+
+        .carousel-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+        }
+
+        .carousel-description {
+            font-size: 1.05rem;
+            color: var(--text-gray);
+            line-height: 1.6;
+        }
+
+        .carousel-controls {
+            position: absolute;
+            bottom: 2rem;
+            left: 2rem;
+            right: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 20;
+        }
+
+        .carousel-dots {
+            display: flex;
+            gap: 0.8rem;
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            cursor: pointer;
+            transition: all 0.3s;
+            border: 1px solid rgba(0, 255, 178, 0.3);
+        }
+
+        .dot.active {
+            background: var(--primary);
+            width: 35px;
+            border-radius: 6px;
+            box-shadow: 0 0 15px rgba(0, 255, 178, 0.6);
+        }
+
+        .carousel-nav {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .carousel-btn {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            border: 2px solid var(--primary);
+            background: transparent;
+            color: var(--primary);
+            cursor: pointer;
+            font-size: 1.3rem;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .carousel-btn:hover {
+            background: rgba(0, 255, 178, 0.1);
+            box-shadow: 0 0 15px rgba(0, 255, 178, 0.4);
+        }
+
+        /* ===== SECCIONES ===== */
+        section {
+            padding: 7rem 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-title h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 800;
+        }
+
+        .section-title p {
+            color: var(--text-gray);
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        /* ===== GRID LAYOUTS ===== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 3rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            padding: 0;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-image {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover .service-image {
+            transform: scale(1.12);
+        }
+
+        .service-content {
+            padding: 2.5rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 0 40px rgba(0, 255, 178, 0.25);
+            transform: translateY(-20px);
+        }
+
+        .service-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.7rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .service-card p {
+            color: var(--text-gray);
+            line-height: 1.8;
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            flex: 1;
+        }
+
+        .service-features {
+            list-style: none;
+        }
+
+        .service-features li {
+            padding: 0.7rem 0;
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            display: flex;
+            gap: 0.8rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .service-features li::before {
+            content: "✓";
+            color: var(--primary);
+            font-weight: 700;
+            min-width: 20px;
+        }
+
+        /* ===== GALERÍA GRANDE ===== */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .gallery-item {
+            position: relative;
+            height: 350px;
+            border-radius: 15px;
+            overflow: hidden;
+            cursor: pointer;
+            border: 1px solid var(--border);
+            transition: all 0.3s;
+        }
+
+        .gallery-item:hover {
+            border-color: var(--primary);
+            box-shadow: 0 0 40px rgba(0, 255, 178, 0.25);
+            transform: scale(1.05);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.15);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(10, 10, 10, 0.95), transparent);
+            padding: 2.5rem;
+            transform: translateY(100%);
+            transition: transform 0.3s;
+            z-index: 10;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        .gallery-text h3 {
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+            font-weight: 700;
+        }
+
+        .gallery-text p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* ===== STEPS ===== */
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .step {
+            position: relative;
+            padding: 0;
+            text-align: center;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .step-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .step:hover .step-image {
+            transform: scale(1.1);
+        }
+
+        .step-content {
+            padding: 2.5rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .step:hover {
+            border-color: var(--primary);
+            box-shadow: 0 0 40px rgba(0, 255, 178, 0.2);
+            transform: translateY(-15px);
+        }
+
+        .step-number {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.8rem;
+            color: var(--dark);
+            margin: 0 auto 1.5rem;
+            box-shadow: 0 0 30px rgba(0, 255, 178, 0.3);
+        }
+
+        .step h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .step p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+
+        /* ===== IMPACTO ===== */
+        .impact-section {
+            background: linear-gradient(135deg, rgba(0, 255, 178, 0.12), rgba(0, 194, 255, 0.12));
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 5rem 3rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 3rem;
+        }
+
+        .impact-item {
+            text-align: center;
+        }
+
+        .impact-icon {
+            font-size: 4.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .impact-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 0.8rem;
+        }
+
+        .impact-label {
+            color: var(--text-gray);
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        /* ===== MATERIALES ===== */
+        .materials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .material-item {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        .material-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .material-item:hover .material-image {
+            transform: scale(1.1);
+        }
+
+        .material-content {
+            padding: 2rem;
+        }
+
+        .material-item:hover {
+            border-color: var(--primary);
+            box-shadow: 0 0 30px rgba(0, 255, 178, 0.2);
+            transform: translateY(-12px);
+        }
+
+        .material-icon {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .material-item h4 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+
+        .material-item p {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+
+        .material-price {
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        /* ===== PRECIOS ===== */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .price-card {
+            background: var(--card-bg);
+            border: 2px solid var(--border);
+            border-radius: 15px;
+            padding: 3.5rem;
+            text-align: center;
+            position: relative;
+            transition: all 0.3s;
+        }
+
+        .price-card.featured {
+            border-color: var(--primary);
+            box-shadow: 0 0 50px rgba(0, 255, 178, 0.3);
+            transform: scale(1.08);
+        }
+
+        .price-card.featured::before {
+            content: "⭐ MÁS POPULAR ⭐";
+            position: absolute;
+            top: -18px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--dark);
+            padding: 0.7rem 2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            letter-spacing: 1.5px;
+        }
+
+        .price-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .price {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 0.8rem;
+            color: var(--primary);
+        }
+
+        .price-period {
+            color: var(--text-gray);
+            margin-bottom: 2.5rem;
+            font-size: 1rem;
+        }
+
+        .price-features {
+            list-style: none;
+            margin-bottom: 3rem;
+            text-align: left;
+        }
+
+        .price-features li {
+            padding: 1rem 0;
+            color: var(--text-gray);
+            border-bottom: 1px solid var(--border);
+            font-size: 0.95rem;
+            display: flex;
+            gap: 0.8rem;
+            line-height: 1.6;
+        }
+
+        .price-features li::before {
+            content: "✓";
+            color: var(--primary);
+            font-weight: 700;
+            min-width: 20px;
+            font-size: 1.2rem;
+        }
+
+        .price-card .btn {
+            width: 100%;
+            padding: 1rem;
+        }
+
+        /* ===== APP SECTION ===== */
+        .app-section {
+            background: linear-gradient(135deg, rgba(0, 255, 178, 0.12), rgba(0, 194, 255, 0.12));
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .app-content h3 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+            font-weight: 800;
+        }
+
+        .app-content p {
+            color: var(--text-gray);
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+            font-size: 0.98rem;
+        }
+
+        .app-buttons {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .app-buttons a {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1.2rem 2.5rem;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            color: var(--primary);
+            text-decoration: none;
+            transition: all 0.3s;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .app-buttons a:hover {
+            border-color: var(--primary);
+            box-shadow: 0 0 30px rgba(0, 255, 178, 0.3);
+            transform: translateY(-3px);
+        }
+
+        .app-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 0 40px rgba(0, 255, 178, 0.15);
+        }
+
+        /* ===== TESTIMONIOS ===== */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .testimonial-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            padding: 3rem;
+            border-radius: 15px;
+            transition: all 0.3s;
+        }
+
+        .testimonial-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 0 40px rgba(0, 255, 178, 0.2);
+            transform: translateY(-15px);
+        }
+
+        .testimonial-header {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            align-items: center;
+        }
+
+        .testimonial-avatar {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--primary);
+        }
+
+        .testimonial-name {
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.15rem;
+        }
+
+        .testimonial-role {
+            color: var(--text-gray);
+            font-size: 0.85rem;
+        }
+
+        .testimonial-stars {
+            color: #FFD700;
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            letter-spacing: 2px;
+        }
+
+        .testimonial-text {
+            color: var(--text-gray);
+            line-height: 1.9;
+            font-size: 0.95rem;
+            font-style: italic;
+        }
+
+        /* ===== BLOG ===== */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 2.5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .blog-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 0 40px rgba(0, 255, 178, 0.2);
+            transform: translateY(-18px);
+        }
+
+        .blog-image {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .blog-card:hover .blog-image {
+            transform: scale(1.12);
+        }
+
+        .blog-content {
+            padding: 2.5rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-date {
+            color: var(--primary);
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+            letter-spacing: 0.5px;
+        }
+
+        .blog-card h3 {
+            color: var(--text);
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            line-height: 1.5;
+            font-weight: 700;
+        }
+
+        .blog-card p {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            flex: 1;
+        }
+
+        .read-more {
+            color: var(--primary);
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+            display: inline-flex;
+            gap: 0.5rem;
+        }
+
+        .read-more:hover {
+            gap: 1rem;
+        }
+
+        /* ===== TEAM ===== */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .team-member {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s;
+            text-align: center;
+        }
+
+        .team-member:hover {
+            border-color: var(--primary);
+            box-shadow: 0 0 40px rgba(0, 255, 178, 0.2);
+            transform: translateY(-15px);
+        }
+
+        .team-photo {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .team-member:hover .team-photo {
+            transform: scale(1.08);
+        }
+
+        .team-info {
+            padding: 2rem;
+        }
+
+        .team-name {
+            color: var(--primary);
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .team-role {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .team-bio {
+            color: var(--text-gray);
+            font-size: 0.85rem;
+            line-height: 1.7;
+        }
+
+        /* ===== FAQ ===== */
+        .faq-container {
+            max-width: 950px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 2rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s;
+            user-select: none;
+        }
+
+        .faq-question:hover {
+            background: rgba(0, 255, 178, 0.08);
+        }
+
+        .faq-question h4 {
+            color: var(--primary);
+            font-size: 1.15rem;
+            font-weight: 700;
+        }
+
+        .faq-toggle {
+            font-size: 1.6rem;
+            color: var(--primary);
+            transition: transform 0.3s;
+        }
+
+        .faq-answer {
+            padding: 0 2rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+            color: var(--text-gray);
+            line-height: 1.9;
+            font-size: 0.95rem;
+        }
+
+        .faq-item.open .faq-answer {
+            padding-bottom: 2rem;
+            max-height: 600px;
+        }
+
+        .faq-item.open .faq-toggle {
+            transform: rotate(180deg);
+        }
+
+        /* ===== WHATSAPP ===== */
+        .whatsapp-button {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            box-shadow: 0 0 50px rgba(0, 255, 178, 0.6);
+            z-index: 999;
+            animation: float 3s ease-in-out infinite, pulse 2s ease-in-out infinite;
+            transition: all 0.3s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-25px); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 0 50px rgba(0, 255, 178, 0.6); }
+            50% { box-shadow: 0 0 70px rgba(0, 255, 178, 1); }
+        }
+
+        .whatsapp-button:hover {
+            transform: scale(1.25);
+            box-shadow: 0 0 100px rgba(0, 255, 178, 1);
+        }
+
+        .whatsapp-popup {
+            position: fixed;
+            bottom: 90px;
+            right: 2rem;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            padding: 1.8rem;
+            max-width: 370px;
+            box-shadow: 0 0 50px rgba(0, 255, 178, 0.3);
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            transition: all 0.3s;
+            backdrop-filter: blur(10px);
+        }
+
+        .whatsapp-popup.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .popup-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.2rem;
+        }
+
+        .popup-header h3 {
+            color: var(--primary);
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .close-btn {
+            background: none;
+            border: none;
+            color: var(--text-gray);
+            cursor: pointer;
+            font-size: 1.5rem;
+            transition: color 0.3s;
+        }
+
+        .close-btn:hover {
+            color: var(--primary);
+        }
+
+        .popup-text {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            margin-bottom: 1.2rem;
+            line-height: 1.6;
+        }
+
+        .popup-input {
+            width: 100%;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            color: var(--text);
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        .popup-input:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: rgba(0, 255, 178, 0.08);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: rgba(10, 10, 10, 0.95);
+            border-top: 1px solid var(--border);
+            padding: 5rem 2rem 2rem;
+            margin-top: 6rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h4 {
+            color: var(--primary);
+            margin-bottom: 1.8rem;
+            font-size: 1.15rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .footer-section a {
+            display: block;
+            color: var(--text-gray);
+            text-decoration: none;
+            margin-bottom: 1rem;
+            transition: color 0.3s;
+            font-size: 0.92rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--primary);
+        }
+
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 3rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            line-height: 1.8;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 968px) {
+            nav { gap: 1rem; }
+            .hero { flex-direction: column; margin-top: 120px; min-height: auto; }
+            .hero h1 { font-size: 2.8rem; }
+            .hero-carousel { height: 350px; }
+            .hero-stats { grid-template-columns: repeat(2, 1fr); }
+            .app-section { grid-template-columns: 1fr; gap: 2rem; padding: 3rem; }
+            .whatsapp-popup { right: 1rem; left: 1rem; max-width: none; }
+            section { padding: 4rem 1rem; }
+            .service-card { padding: 0; }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER PROFESIONAL -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">♻️ ECOFLOW</div>
+                <nav>
+                    <a href="#servicios">Servicios</a>
+                    <a href="#galeria">Galería</a>
+                    <a href="#como">Cómo Funciona</a>
+                    <a href="#impacto">Impacto</a>
+                    <a href="#materiales">Materiales</a>
+                    <a href="#precios">Precios</a>
+                    <a href="#blog">Blog</a>
+                    <a href="#team">Equipo</a>
+                </nav>
+                <button class="btn" onclick="toggleWhatsappPopup()">Contactar Ahora</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO MEGAEXTENSIVO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Reciclaje Inteligente para el Futuro del Planeta</h1>
+            <p class="hero-subtitle">EcoFlow es la solución integral y revolucionaria que transforma completamente cómo reciclamos en Bolivia. Recolectamos tus materiales reciclables directamente desde tu puerta con horarios flexibles y profesionalismo garantizado. A cambio, ganas puntos verdes que puedes canjear por dinero, productos y experiencias valiosas. Cada kilogramo que reciclas es un paso colosal hacia un planeta más limpio, saludable y próspero para las próximas generaciones. Sostenibilidad que literalmente paga.</p>
+            
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number">15,000+</div>
+                    <div class="stat-label">Clientes activos felices</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">500T</div>
+                    <div class="stat-label">Material reciclado</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">2.5M</div>
+                    <div class="stat-label">Puntos distribuidos</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Árboles salvados</div>
+                </div>
+            </div>
+
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToSection('servicios')">Solicitar Servicio Hoy</button>
+                <button class="btn-secondary" onclick="scrollToSection('precios')">Ver Planes</button>
+            </div>
+        </div>
+
+        <div class="hero-carousel">
+            <div class="carousel">
+                <div class="carousel-slide active">
+                    <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b3f4?w=700&h=550&fit=crop" alt="Recolección">
+                    <div class="carousel-overlay">
+                        <div class="carousel-title">Recolección Profesional a Domicilio</div>
+                        <div class="carousel-description">Equipo capacitado recogiendo responsablemente tus materiales en el horario que elijas</div>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1532996122724-8f3c2cd83c5d?w=700&h=550&fit=crop" alt="Sostenibilidad">
+                    <div class="carousel-overlay">
+                        <div class="carousel-title">Impacto Ambiental Positivo</div>
+                        <div class="carousel-description">Cada recolección contribuye significativamente a la protección del planeta</div>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1559027615-cd2628902d4a?w=700&h=550&fit=crop" alt="Recompensas">
+                    <div class="carousel-overlay">
+                        <div class="carousel-title">Gana Recompensas Exclusivas</div>
+                        <div class="carousel-description">Canjea puntos verdes por dinero, productos premium y experiencias valiosas</div>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=700&h=550&fit=crop" alt="Tecnología">
+                    <div class="carousel-overlay">
+                        <div class="carousel-title">Seguimiento GPS en Vivo 24/7</div>
+                        <div class="carousel-description">Rastra exactamente dónde está tu recolector en tiempo real desde la app</div>
+                    </div>
+                </div>
+
+                <div class="carousel-controls">
+                    <div class="carousel-dots">
+                        <div class="dot active" onclick="goToSlide(0)"></div>
+                        <div class="dot" onclick="goToSlide(1)"></div>
+                        <div class="dot" onclick="goToSlide(2)"></div>
+                        <div class="dot" onclick="goToSlide(3)"></div>
+                    </div>
+                    <div class="carousel-nav">
+                        <button class="carousel-btn" onclick="prevSlideFunc()">❮</button>
+                        <button class="carousel-btn" onclick="nextSlideFunc()">❯</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS EXTENSO -->
+    <section id="servicios">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestros Servicios Premium Completos</h2>
+                <p>Soluciones integradas de reciclaje perfectamente adaptadas a tus necesidades específicas. Desde recolección residencial básica hasta programas empresariales complejos con certificación ambiental verificada y reportes mensuales detallados. Todos nuestros servicios incluyen rastreo GPS, puntos verdes y soporte prioritario 24/7.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1532996122724-8f3c2cd83c5d?w=500&h=240&fit=crop" alt="Recolección Programada" class="service-image">
+                    <div class="service-content">
+                        <div class="service-icon">🚚</div>
+                        <h3>Recolección Programada</h3>
+                        <p>Servicio de recolección flexible y personalizado que se adapta perfectamente a tu generación de residuos. Elige frecuencia semanal, quincenal o mensual. Nuestro equipo profesional llega puntualmente en horario exacto con vehículos modernos, limpios y equipados con sistemas de seguridad avanzados. Ideal para hogares regulares que generan reciclables constantemente.</p>
+                        <ul class="service-features">
+                            <li>Horario totalmente flexible (8am-6pm)</li>
+                            <li>Frecuencia semanal, quincenal o mensual</li>
+                            <li>Capacidad hasta 50kg por recolección</li>
+                            <li>Comprobante digital automático</li>
+                            <li>Puntos verdes sin límite máximo</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1559027615-cd2628902d4a?w=500&h=240&fit=crop" alt="Recolección Express" class="service-image">
+                    <div class="service-content">
+                        <div class="service-icon">⚡</div>
+                        <h3>Recolección Express 24H</h3>
+                        <p>Para situaciones urgentes donde necesitas una recolección inmediata. Después de una mudanza, acumulación excepcional o situación de emergencia ambiental. Garantizamos llegada en máximo 24 horas con equipo especializado. Disponible incluso fines de semana y festivos. Tarifa adicional mínima. Sin restricciones de cantidad o horario.</p>
+                        <ul class="service-features">
+                            <li>Respuesta garantizada 24 horas</li>
+                            <li>Sin restricciones de horario</li>
+                            <li>Capacidad hasta 100kg</li>
+                            <li>Disponible fines de semana</li>
+                            <li>Atención prioritaria vía app</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=500&h=240&fit=crop" alt="Empresarial" class="service-image">
+                    <div class="service-content">
+                        <div class="service-icon">🏢</div>
+                        <h3>Servicio Empresarial</h3>
+                        <p>Solución integral de gestión de residuos para empresas, restaurantes, oficinas y negocios de cualquier tamaño. Ofrecemos contenedores en comodato sin costo, recolecciones frecuentes personalizadas, reportes ambientales mensuales detallados y asesor corporativo dedicado. Perfecta para empresas buscando certificación ambiental y posicionamiento ESG.</p>
+                        <ul class="service-features">
+                            <li>Contenedores comodato gratuito</li>
+                            <li>Recolecciones diarias/semanales</li>
+                            <li>Reportes impacto ambiental</li>
+                            <li>Asesor corporativo dedicado</li>
+                            <li>Certificado eco verificado</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=500&h=240&fit=crop" alt="Dashboard" class="service-image">
+                    <div class="service-content">
+                        <div class="service-icon">📱</div>
+                        <h3>Dashboard Inteligente Premium</h3>
+                        <p>Controla toda tu experiencia EcoFlow desde cualquier dispositivo en cualquier momento. Aplicaciones nativas iOS y Android con interfaz intuitiva, segura con encriptación bancaria, y sincronización automática. Visualiza historial completo, puntos ganados, estado de pedidos, estadísticas ambientales y más. Notificaciones push en tiempo real para cada evento.</p>
+                        <ul class="service-features">
+                            <li>Apps iOS y Android nativas</li>
+                            <li>Web dashboard completo</li>
+                            <li>Historial de todas las recolecciones</li>
+                            <li>Notificaciones en vivo</li>
+                            <li>Gestión puntos y recompensas</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?w=500&h=240&fit=crop" alt="GPS" class="service-image">
+                    <div class="service-content">
+                        <div class="service-icon">🗺️</div>
+                        <h3>Rastreo GPS Avanzado</h3>
+                        <p>Sigue exactamente dónde está tu recolector en tiempo real con actualización cada 10 segundos. Mapas interactivos detallados, notificaciones automáticas cuando se aproxime, estimación ultra precisa de tiempo de llegada. Visualiza nombre, foto y calificación del recolector. Comunicación directa vía app para cualquier necesidad. Historial completo de rutas realizadas.</p>
+                        <ul class="service-features">
+                            <li>GPS actualización cada 10 segundos</li>
+                            <li>Notificaciones automáticas proximidad</li>
+                            <li>Estimación tiempo ultra precisa</li>
+                            <li>Historial rutas completo</li>
+                            <li>Chat directo con recolector</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1559027615-cd2628902d4a?w=500&h=240&fit=crop" alt="Certificado" class="service-image">
+                    <div class="service-content">
+                        <div class="service-icon">💚</div>
+                        <h3>Certificado Eco Verificado</h3>
+                        <p>Recibe certificados digitales personalizados mensuales que demuestran tu contribución real medible al planeta. Cada certificado cuantifica exactamente: kilogramos reciclados, árboles salvados, CO₂ evitado, agua ahorrada, energía economizada. Formato PDF descargable, shareable en redes sociales. Demuestra tu compromiso ambiental al mundo. Insignias y logros desbloqueables.</p>
+                        <ul class="service-features">
+                            <li>Certificado digital personalizado</li>
+                            <li>Impacto cuantificado verificado</li>
+                            <li>Shareable en redes sociales</li>
+                            <li>Historial contribuciones</li>
+                            <li>Insignias y logros</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERÍA PROFESIONAL -->
+    <section id="galeria">
+        <div class="container">
+            <div class="section-title">
+                <h2>Galería de Operaciones en Acción</h2>
+                <p>Observa nuestro proceso completo desde la recolección hasta el procesamiento final. Equipo profesional, instalaciones modernas y tecnología de punta para asegurar máxima eficiencia y responsabilidad ambiental en cada paso.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b3f4?w=500&h=350&fit=crop" alt="Recolección">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Recolección en Hogares</h3>
+                            <p>Equipo capacitado visitando domicilios con vehículos modernos y profesionalismo absoluto. Recogida segura, ordenada y respetuosa de todos los residuos reciclables separados adecuadamente por el cliente.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1532996122724-8f3c2cd83c5d?w=500&h=350&fit=crop" alt="Clasificación">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Centro Clasificación Automatizado</h3>
+                            <p>Instalaciones modernas con tecnología de última generación para clasificación precisa de todos los materiales. Separación por tipo, color y composición para máxima eficiencia de procesamiento posterior.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559027615-cd2628902d4a?w=500&h=350&fit=crop" alt="Procesamiento">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Procesamiento Avanzado</h3>
+                            <p>Tecnología de punta transformando residuos en nuevas materias primas valiosas. Compactación, trituración y preparación para reutilización industrial y comercial de máxima calidad.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=500&h=350&fit=crop" alt="Equipo">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Equipo Profesional Capacitado</h3>
+                            <p>Profesionales altamente entrenados y certificados en manejo de residuos, seguridad ambiental y atención al cliente. Comprometidos genuinamente con el cambio ambiental positivo y sostenible.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=500&h=350&fit=crop" alt="Sostenibilidad">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Impacto Sostenible Medible</h3>
+                            <p>Contribuyendo activamente al futuro del planeta a través de acciones concretas, medibles y verificables. Cada recolección representa un paso hacia ciudades y comunidades más limpias y verdes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559027615-cd2628902d4a?w=500&h=350&fit=crop" alt="Comunidad">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Comunidad Verde Conectada</h3>
+                            <p>Miles de ciudadanos bolivianos unidos por un objetivo común: proteger nuestro planeta para las próximas generaciones. Juntos estamos creando un movimiento real de cambio ambiental positivo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CÓMO FUNCIONA DETAILED -->
+    <section id="como">
+        <div class="container">
+            <div class="section-title">
+                <h2>¿Cómo Funciona EcoFlow?</h2>
+                <p>Proceso simple, transparente y efectivo en cuatro pasos. Desde tu registro hasta ganar recompensas valiosas. Cada paso está diseñado para ser lo más fácil, rápido y satisfecho posible para ti. Ninguna complejidad innecesaria, solo sostenibilidad que funciona.</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f70504504?w=500&h=220&fit=crop" alt="Registro" class="step-image">
+                    <div class="step-content">
+                        <div class="step-number">1</div>
+                        <h3>Regístrate en 2 Minutos</h3>
+                        <p>Crea tu cuenta completamente gratuita en nuestro website o descarga la app en iOS/Android. Solo necesitas nombre completo, correo válido, dirección exacta y teléfono activo. Proceso 100% seguro con encriptación bancaria. Sin cargos de registro. Sin compromisos forzados. Listo para empezar inmediatamente.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <img src="https://images.unsplash.com/photo-1559027615-cd2628902d4a?w=500&h=220&fit=crop" alt="Separación" class="step-image">
+                    <div class="step-content">
+                        <div class="step-number">2</div>
+                        <h3>Separa Tus Materiales</h3>
+                        <p>Empieza a separar residuos domésticos: plástico (botellas, envases), vidrio (botellas, frascos), papel (periódicos, revistas), cartón (cajas), metales (latas, cobre). Ponlos en bolsas limpias o contenedores separados. Asegúrate estén secos y limpios. Recibirás guía detallada sobre cómo hacerlo correctamente. Es más fácil de lo que piensas.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?w=500&h=220&fit=crop" alt="Solicitud" class="step-image">
+                    <div class="step-content">
+                        <div class="step-number">3</div>
+                        <h3>Solicita Tu Recolección</h3>
+                        <p>Abre la app EcoFlow, navega a "Nueva Recolección", elige fecha y hora conveniente (8am-6pm, cualquier día). Confirma cantidad aproximada de material. Sistema busca recolectores disponibles en tu zona. Recibirás confirmación inmediata con nombre, foto y vehículo del recolector. Rastrealo en vivo desde solicitud hasta llegada exacta a tu puerta.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <img src="https://images.unsplash.com/photo-1559027615-cd2628902d4a?w=500&h=220&fit=crop" alt="Recompensas" class="step-image">
+                    <div class="step-content">
+                        <div class="step-number">4</div>
+                        <h3>¡Gana Recompensas!</h3>
+                        <p>Después de cada recolección exitosa, recibirás puntos verdes automáticamente. Fórmula simple: 1 kilogramo reciclado = 1 punto verde. Sin límite máximo. Acumula y canjea cuando desees: dinero en tu cuenta, productos de tiendas aliadas, descuentos exclusivos, o donaciones a ONGs. ¡Sostenibilidad que literalmente paga a tu bolsillo mensualmente!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPACTO AMBIENTAL -->
+    <section id="impacto">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestro Impacto Ambiental Global</h2>
+                <p>Números reales, auditados y verificados que demuestran nuestro compromiso genuino con la protección del planeta. Cada métrica representa acciones concretas y medibles hacia un futuro más sostenible para Bolivia y el mundo.</p>
+            </div>
+            <div class="impact-section">
+                <div class="impact-grid">
+                    <div class="impact-item">
+                        <div class="impact-icon">♻️</div>
+                        <div class="impact-number">500+ T</div>
+                        <div class="impact-label">Toneladas de material reciclado exitosamente transformado en nuevas materias primas</div>
+                    </div>
+                    <div class="impact-item">
+                        <div class="impact-icon">🌍</div>
+                        <div class="impact-number">2M+ kg</div>
+                        <div class="impact-label">De CO₂ equivalente evitado de ser emitido a la atmósfera</div>
+                    </div>
+                    <div class="impact-item">
+                        <div class="impact-icon">🌳</div>
+                        <div class="impact-number">50K+</div>
+                        <div class="impact-label">Árboles salvados de la deforestación por conservación de recursos</div>
+                    </div>
+                    <div class="impact-item">
+                        <div class="impact-icon">💧</div>
+                        <div class="impact-number">100M+ L</div>
+                        <div class="impact-label">Litros de agua ahorrados en procesos de producción industrial</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MATERIALES ACEPTADOS DETAILED -->
+    <section id="materiales">
+        <div class="container">
+            <div class="section-title">
+                <h2>Materiales que Aceptamos</h2>
+                <p>Amplia variedad de materiales reciclables de alta calidad. Consulta nuestros precios actualizados en tiempo real que fluctúan según el mercado internacional. Especificaciones detalladas para cada tipo de material aceptado.</p>
+            </div>
+            <div class="materials-grid">
+                <div class="material-item">
+                    <img src="https://images.unsplash.com/photo-1609949-e4cbacd81b04?w=450&h=200&fit=crop" alt="Plástico" class="material-image">
+                    <div class="material-content">
+                        <div class="material-icon">🔵</div>
+                        <h4>Plástico PET y HDPE</h4>
+                        <p>Botellas de bebida, envases de alimentos, recipientes, bolsas plásticas. Deben estar limpios, sin residuos. Preferiblemente compactados. Aceptamos códigos de reciclaje 1 y 2. Procesamiento automatizado para máxima recuperación de material.</p>
+                        <div class="material-price">Bs 2-5/kg según tipo y mercado</div>
+                    </div>
+                </div>
+
+                <div class="material-item">
+                    <img src="https://images.unsplash.com/photo-1576074328882-5d0191c3d640?w=450&h=200&fit=crop" alt="Vidrio" class="material-image">
+                    <div class="material-content">
+                        <div class="material-icon">🟢</div>
+                        <h4>Vidrio Íntegro y Limpio</h4>
+                        <p>Botellas de bebida intactas, frascos de conserva limpios, vasos y recipientes sin roturas o grietas. Deben estar completamente íntegros. Preferiblemente secos internamente. Separación por color para máxima calidad de procesamiento posterior en industria.</p>
+                        <div class="material-price">Bs 1-3/kg según color y pureza</div>
+                    </div>
+                </div>
+
+                <div class="material-item">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=450&h=200&fit=crop" alt="Cartón" class="material-image">
+                    <div class="material-content">
+                        <div class="material-icon">📦</div>
+                        <h4>Cartón Corrugado</h4>
+                        <p>Cajas de cartón, empaques corrugados, cartón blanco y mixto, cartón de huevo. Preferiblemente compactado en paquetes amarrados. Debe estar seco y sin contaminación de alimentos. Procesamiento por compactación industrial para optimizar espacio y transporte.</p>
+                        <div class="material-price">Bs 0.5-1/kg según tipo y compactación</div>
+                    </div>
+                </div>
+
+                <div class="material-item">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=450&h=200&fit=crop" alt="Papel" class="material-image">
+                    <div class="material-content">
+                        <div class="material-icon">📄</div>
+                        <h4>Papel Blanco y Mixto</h4>
+                        <p>Periódicos, revistas, hojas bond, cuadernos, catálogos, directorios. Sin papeles mojados, grasientos o muy sucios. Preferibles secos y agrupados en paquetes pequeños. Procesamiento por pulpado para recuperación máxima de fibra celulosa de alta calidad.</p>
+                        <div class="material-price">Bs 0.3-0.8/kg según calidad y tipo</div>
+                    </div>
+                </div>
+
+                <div class="material-item">
+                    <img src="https://images.unsplash.com/photo-1541479551063-1e5a5b2c9510?w=450&h=200&fit=crop" alt="Metales" class="material-image">
+                    <div class="material-content">
+                        <div class="material-icon">🥫</div>
+                        <h4>Metales Diversos Puros</h4>
+                        <p>Latas de aluminio, acero, cables de cobre, hierro, latón, cobre puro. Deben estar limpios sin óleo ni contaminantes. Pagamos más por metales de mayor pureza. Consulta precios especiales para volúmenes grandes. Procesamiento por fusión para reutilización industrial de máxima calidad.</p>
+                        <div class="material-price">Bs 5-15/kg según metal y pureza</div>
+                    </div>
+                </div>
+
+                <div class="material-item">
+                    <img src="https://images.unsplash.com/photo-1595328055025-ba40cc0b0e3b?w=450&h=200&fit=crop" alt="Electrónicos" class="material-image">
+                    <div class="material-content">
+                        <div class="material-icon">⚙️</div>
+                        <h4>Electrónicos Especializados</h4>
+                        <p>Teléfonos móviles, computadoras, laptops, tablets, cables electrónicos, baterías. Requiere recolección especializada y manejo seguro por personal capacitado. Contacta antes de agendar. Procesamiento bajo protocolos ambientales internacionales de máxima responsabilidad.</p>
+                        <div class="material-price">Precios especiales según equipamiento</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRECIOS MEGA DETAILED -->
+    <section id="precios">
+        <div class="container">
+            <div class="section-title">
+                <h2>Planes y Precios Transparentes</h2>
+                <p>Elige el plan perfecto que se adapte exactamente a tus necesidades. Todos son flexibles, sin contratos forzados, sin penalizaciones por cambio o cancelación. Puedes cambiar cuando lo desees sin cargos adicionales. Transparencia total en precios.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <h3>Plan Básico</h3>
+                    <div class="price">Bs 15</div>
+                    <div class="price-period">por recolección individual</div>
+                    <ul class="price-features">
+                        <li>1 recolección al mes</li>
+                        <li>Hasta 20 kg de material reciclable</li>
+                        <li>Rastreo básico por GPS</li>
+                        <li>Gana 15 puntos verdes por recolección</li>
+                        <li>Comprobante digital automático</li>
+                        <li>Atención por email o WhatsApp</li>
+                    </ul>
+                    <button class="btn">Activar Plan Básico</button>
+                </div>
+
+                <div class="price-card featured">
+                    <h3>Plan Familiar</h3>
+                    <div class="price">Bs 35</div>
+                    <div class="price-period">por mes (2 recolecciones)</div>
+                    <ul class="price-features">
+                        <li>2 recolecciones completas por mes</li>
+                        <li>Hasta 50 kg de material por recolección</li>
+                        <li>Rastreo GPS completo en tiempo real</li>
+                        <li>Gana 80+ puntos verdes mensuales</li>
+                        <li>Dashboard premium con estadísticas</li>
+                        <li>Soporte prioritario vía WhatsApp</li>
+                        <li>Notificaciones en vivo de recolector</li>
+                    </ul>
+                    <button class="btn">Activar Plan Familiar ⭐</button>
+                </div>
+
+                <div class="price-card">
+                    <h3>Plan Empresarial</h3>
+                    <div class="price">Bs 150</div>
+                    <div class="price-period">por mes (recolecciones ilimitadas)</div>
+                    <ul class="price-features">
+                        <li>Recolecciones ilimitadas sin restricción</li>
+                        <li>Contenedores en comodato sin costo</li>
+                        <li>Certificado eco mensual verificado</li>
+                        <li>Gana 500+ puntos verdes mensuales</li>
+                        <li>Reportes detallados personalizados</li>
+                        <li>Asesor corporativo dedicado 24/7</li>
+                        <li>API integración para sistemas propios</li>
+                    </ul>
+                    <button class="btn">Contactar Equipo Ventas</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- APP SECTION MEGA -->
+    <section>
+        <div class="container">
+            <div class="app-section">
+                <div class="app-content">
+                    <h3>Descarga la App EcoFlow Hoy</h3>
+                    <p>Gestiona completamente tu experiencia de reciclaje desde tu móvil o computadora. Acumula puntos verdes sin límite y canjéalos por recompensas valiosas. Control total desde tu bolsillo con interfaz intuitiva, segura con encriptación bancaria, y sincronización automática en todos tus dispositivos.</p>
+                    <p>Disponible nativamente en iOS y Android. También como aplicación web progresiva. Notificaciones push en tiempo real, historial completo, estadísticas visuales de impacto ambiental, acceso a todas las características premium. Descarga gratuita, sin publicidades invasoras, sin costos ocultos.</p>
+                    <div class="app-buttons">
+                        <a href="https://apps.apple.com">📱 App Store iOS</a>
+                        <a href="https://play.google.com">🔵 Google Play Android</a>
+                        <a href="#">💻 Web Dashboard</a>
+                    </div>
+                </div>
+                <div class="app-image">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400&h=700&fit=crop" alt="EcoFlow App Mobile">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS MEGA -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>Lo que Dicen Nuestros Clientes Satisfechos</h2>
+                <p>Miles de personas transformando sus hábitos ambientales con EcoFlow. Historias reales de impacto, ganancias y satisfacción. Cada testimonio representa un compromiso genuino con el planeta y con sus propias recompensas.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://i.pravatar.cc/70?img=1" alt="María López" class="testimonial-avatar">
+                        <div>
+                            <div class="testimonial-name">María López García</div>
+                            <div class="testimonial-role">La Paz, Bolivia</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"EcoFlow transformó completamente mi relación con el reciclaje. El servicio es impecablemente puntual, los recolectores son profesionales y muy respetuosos. Ya he ganado más de Bs 300 en recompensas en solo 3 meses. Recomiendo a toda mi familia, amigos y comunidad. ¡El planeta lo necesita!"</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://i.pravatar.cc/70?img=2" alt="Carlos" class="testimonial-avatar">
+                        <div>
+                            <div class="testimonial-name">Carlos Mendoza Sánchez</div>
+                            <div class="testimonial-role">Restaurante, El Alto</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Para nuestro negocio es absolutamente perfecto. Vienen 3 veces semanales, todo súper organizado y profesional. El certificado eco mensual realmente nos ayuda con clientes conscientes del ambiente. Recomendado completamente para cualquier empresa."</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://i.pravatar.cc/70?img=3" alt="Daniela" class="testimonial-avatar">
+                        <div>
+                            <div class="testimonial-name">Daniela Rojas Fernández</div>
+                            <div class="testimonial-role">La Paz, Bolivia</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"La app es excelente y muy fácil de usar incluso para mi mamá de 60 años. Me encanta poder rastrear al recolector en vivo. Me siento completamente tranquila sabiendo exactamente cuándo llegará. ¡Excelente iniciativa ambiental boliviana!"</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://i.pravatar.cc/70?img=4" alt="Juan" class="testimonial-avatar">
+                        <div>
+                            <div class="testimonial-name">Juan Pérez Torres</div>
+                            <div class="testimonial-role">Oficina Corporativa, La Paz</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"El plan empresarial es completo y bien pensado. El asesor dedicado realmente nos ayuda constantemente. Los reportes son detalladísimos. Todo muy profesional y responsable. Recomendado al 100% para empresas grandes o pequeñas."</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://i.pravatar.cc/70?img=5" alt="Patricia" class="testimonial-avatar">
+                        <div>
+                            <div class="testimonial-name">Patricia González Ruiz</div>
+                            <div class="testimonial-role">La Paz, Bolivia</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Perfecto absolutamente para familias conscientes como la nuestra. Mis hijos aprenden sobre reciclaje mientras ganamos puntos. Impacto real medible en el planeta. ¡Muchas gracias EcoFlow por lo que hacen diariamente!"</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://i.pravatar.cc/70?img=6" alt="Roberto" class="testimonial-avatar">
+                        <div>
+                            <div class="testimonial-name">Roberto Silva Núñez</div>
+                            <div class="testimonial-role">Comercio, La Paz</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Experiencia totalmente excelente. Equipo súper profesional, puntuales siempre y comprometidos genuinamente con el ambiente. Calidad de servicio inmejorable. ¡Gracias EcoFlow por cambiar positivamente a Bolivia y el mundo!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOG MEGA EXTENSO -->
+    <section id="blog">
+        <div class="container">
+            <div class="section-title">
+                <h2>Blog y Recursos Educativos</h2>
+                <p>Aprende profundamente sobre reciclaje responsable, sostenibilidad ambiental y cómo puedes hacer diferencia real. Artículos detallados, guías prácticas, casos de éxito. Actualizamos constantemente con contenido valioso educativo.</p>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b3f4?w=500&h=280&fit=crop" alt="Blog" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-date">📅 15 de Marzo, 2024</div>
+                        <h3>Guía Completa: Cómo Reciclar Correctamente en Casa</h3>
+                        <p>Aprende la forma absolutamente correcta de separar tus residuos evitando cualquier contaminación cruzada. Maximiza tu impacto ambiental real. Incluye tips prácticos y fáciles que toda tu familia puede aplicar inmediatamente sin esfuerzo.</p>
+                        <a href="#" class="read-more">Leer artículo completo →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1532996122724-8f3c2cd83c5d?w=500&h=280&fit=crop" alt="Blog" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-date">📅 12 de Marzo, 2024</div>
+                        <h3>Impacto de Recompensas Verdes en Comunidad Boliviana</h3>
+                        <p>Historias reales verificadas de clientes que transformaron sus hábitos ambientales. Cómo sus puntos verdes ganados contribuyeron a proyectos ambientales locales concretos. Testimonios genuinos de personas como tú haciendo diferencia.</p>
+                        <a href="#" class="read-more">Leer artículo completo →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1559027615-cd2628902d4a?w=500&h=280&fit=crop" alt="Blog" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-date">📅 10 de Marzo, 2024</div>
+                        <h3>Tecnología AI para Detectar Materiales Reciclables</h3>
+                        <p>Descubre cómo inteligencia artificial revoluciona globalmente el reciclaje moderno. Reconocimiento automático preciso de materiales para máxima eficiencia operativa. Clasificación perfecta. El futuro inteligente del reciclaje es ahora mismo.</p>
+                        <a href="#" class="read-more">Leer artículo completo →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=500&h=280&fit=crop" alt="Blog" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-date">📅 8 de Marzo, 2024</div>
+                        <h3>Ruta del Plástico: De Tu Casa a Nueva Vida</h3>
+                        <p>¿Qué sucede exactamente con tu plástico después de recolectarlo? Sigue su viaje completo fascinante en nuestro proceso de reciclaje profesional. Desde recepción inicial hasta transformación final en nuevos productos valiosos. Transparencia total.</p>
+                        <a href="#" class="read-more">Leer artículo completo →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1559027615-cd2628902d4a?w=500&h=280&fit=crop" alt="Blog" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-date">📅 5 de Marzo, 2024</div>
+                        <h3>Sostenibilidad Corporativa: Beneficios Reales Empresariales</h3>
+                        <p>Por qué empresas se benefician enormemente del reciclaje responsable. Impuestos verdes, marketing responsable, ROI ambiental demostrado. Casos de éxito reales de empresas bolivianas transformadas positivamente. Invertir en ambiente es invertir en futuro.</p>
+                        <a href="#" class="read-more">Leer artículo completo →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=500&h=280&fit=crop" alt="Blog" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-date">📅 1 de Marzo, 2024</div>
+                        <h3>Resoluciones Verdes: Mantén Compromiso Ambiental</h3>
+                        <p>Consejos prácticos para mantener tu hábito de reciclaje consistente todo el año. Cómo convertir el reciclaje en parte natural de tu rutina diaria sin esfuerzo. Motivación constante y estrategias psicológicas comprobadas por expertos.</p>
+                        <a href="#" class="read-more">Leer artículo completo →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM SECTION -->
+    <section id="team">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestro Equipo Apasionado</h2>
+                <p>Profesionales altamente capacitados y genuinamente comprometidos con transformar el reciclaje en Bolivia. Expertos en sostenibilidad, tecnología, logística y servicio al cliente. Cada miembro dedica su energía diaria al cambio ambiental positivo.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="https://i.pravatar.cc/280?img=10" alt="CEO" class="team-photo">
+                    <div class="team-info">
+                        <div class="team-name">Carlos Morales</div>
+                        <div class="team-role">Fundador & CEO</div>
+                        <div class="team-bio">Emprendedor ambiental con 15 años de experiencia en sostenibilidad. Visionario detrás de EcoFlow. Apasionado por transformar Bolivia en líder ambiental regional.</div>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <img src="https://i.pravatar.cc/280?img=20" alt="CTO" class="team-photo">
+                    <div class="team-info">
+                        <div class="team-name">Patricia Ruiz</div>
+                        <div class="team-role">Directora Tecnología</div>
+                        <div class="team-bio">Ingeniera de sistemas con especialización en IA y logística. Experta en aplicaciones móviles y plataformas de rastreo. Garantiza máxima calidad técnica.</div>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <img src="https://i.pravatar.cc/280?img=30" alt="Operations" class="team-photo">
+                    <div class="team-info">
+                        <div class="team-name">Roberto Fernández</div>
+                        <div class="team-role">Director Operaciones</div>
+                        <div class="team-bio">Experto en logística y gestión de residuos. 12 años optimizando procesos de reciclaje. Garantiza recolecciones puntales y procesamiento eficiente.</div>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <img src="https://i.pravatar.cc/280?img=40" alt="Community" class="team-photo">
+                    <div class="team-info">
+                        <div class="team-name">Daniela López</div>
+                        <div class="team-role">Directora Comunidad</div>
+                        <div class="team-bio">Especialista en sostenibilidad social y relaciones comunitarias. Conecta EcoFlow con ciudadanos y empresas. Impulsa movimiento ambiental local.</div>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <img src="https://i.pravatar.cc/280?img=50" alt="Marketing" class="team-photo">
+                    <div class="team-info">
+                        <div class="team-name">Juan Silva</div>
+                        <div class="team-role">Director Marketing</div>
+                        <div class="team-bio">Profesional de comunicación digital con 8 años de experiencia. Amplifica mensaje ambiental de EcoFlow. Estratega de crecimiento comprobado.</div>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <img src="https://i.pravatar.cc/280?img=60" alt="Support" class="team-photo">
+                    <div class="team-info">
+                        <div class="team-name">María González</div>
+                        <div class="team-role">Directora Servicio Clientela</div>
+                        <div class="team-bio">Experta en atención al cliente y resolución de problemas. Garantiza satisfacción total de cada usuario. Disponible 24/7 para apoyar tu experiencia.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ MEGA EXPANDIDO -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>Preguntas Frecuentes Completas</h2>
+                <p>Resolvemos absolutamente todas tus dudas sobre EcoFlow, nuestro servicio, precios y funcionamiento. Si no encuentras respuesta a tu pregunta específica, contacta directamente con nuestro equipo dedicado.</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQItem(this)">
+                        <h4>¿Cuál es exactamente el horario de recolección disponible?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Recolectamos de lunes a sábado, de 8:00 AM a 6:00 PM. Puedes elegir tu horario preferido exacto al solicitar el servicio en la app. Los domingos y días festivos están disponibles con una tarifa adicional de Bs 10. Para el Plan Express, ofrecemos recolección de emergencia 24/7 en todas las zonas de cobertura. Simplemente solicita en la app y confirmaremos disponibilidad inmediata en tu zona.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQItem(this)">
+                        <h4>¿Cuánto dinero real puedo ganar con los Puntos Verdes?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Cada kilogramo de material reciclado = 1 punto verde acumulativo. 100 puntos verdes = Bs 50 en vales para nuestras tiendas aliadas. No hay límite máximo de puntos que puedas acumular. Puedes canjearlos por productos reales, descuentos exclusivos en servicios, o donarlos a ONGs ambientales certificadas. Algunos clientes activos y consistentes ganan entre Bs 500-1500 mensuales reciclando regularmente. Todo depende completamente de tu nivel de actividad mensual.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQItem(this)">
+                        <h4>¿Cómo reporto problemas con el servicio de recolección?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Hay múltiples formas fáciles de reportar. Puedes reportar directamente en la app usando el botón "Reportar Incidencia", enviar mensaje por WhatsApp al +591 74074302, o escribir email a info@ecoflow.bo. Nuestro equipo dedicado responde en máximo 24 horas garantizado. Si hay cualquier problema con el servicio, ofrecemos una recolección adicional completamente gratis sin costo. La satisfacción total del cliente es nuestra máxima prioridad absoluta.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQItem(this)">
+                        <h4>¿Aceptan vidrio roto o materiales considerados peligrosos?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>El vidrio debe estar completamente íntegro, sin ninguna rotura ni grietas visibles, completamente limpio y preferiblemente seco. Vidrio roto requiere que contactes antes para evaluar la situación específica. Materiales peligrosos como pilas, químicos, aceites usados, requieren recolección especializada certificada. Consultamos disponibilidad según tu zona geográfica exacta. No cobramos absolutamente nada por hacer la evaluación inicial. Esto es por la seguridad completa de nuestro equipo profesional.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQItem(this)">
+                        <h4>¿En qué zonas específicas de Bolivia operan actualmente?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Cubrimos actualmente La Paz, El Alto y zonas adyacentes dentro del área metropolitana completa. Para verificar disponibilidad exacta en tu ubicación, ingresa simplemente tu código postal o dirección completa en la app. Estamos expandiendo constantemente a nuevas zonas regularmente. Si tu ubicación no está cubierta actualmente, puedes solicitar que la agreguemos a nuestra ruta de expansión. Recibimos constantemente solicitudes de clientes de otras ciudades bolivianas.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQItem(this)">
+                        <h4>¿Cómo protegen mi información personal y privacidad total?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Tu información está completamente protegida con encriptación de nivel bancario certificada (SSL/TLS 256-bit). Nunca compartimos datos personales con terceros sin tu consentimiento explícito escrito. Cumplimos totalmente con todas las regulaciones internacionales de protección de datos privacy. Puedes solicitar acceso, modificación o eliminación completa de tus datos en cualquier momento sin restricciones. Tenemos política de privacidad transparente y detallada en nuestro website principal. Auditoría de seguridad anual certificada.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQItem(this)">
+                        <h4>¿Puedo cambiar, suspender o cancelar mi plan cuando desee?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sí, completamente sin restricciones. Sin penalizaciones económicas ni cargos ocultos de cancelación. Puedes cambiar entre planes, suspender temporalmente tu servicio, o cancelar definitivamente desde la app en cualquier momento sin motivos requeridos. Tus puntos verdes acumulados permanecen en tu cuenta indefinidamente sin expiración nunca. No hay contratos obligatorios forzados de ningún tipo. Solo queremos mantener tu satisfacción completa y confianza genuina en EcoFlow siempre.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQItem(this)">
+                        <h4>¿Cómo puedo verificar exactamente mi impacto ambiental personal?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>En tu dashboard personal detallado puedes ver un desglose completo visualizado: kilogramos reciclados totales, árboles salvados calculados, agua ahorrada litros, CO₂ evitado kilogramos, energía economizada. Generamos certificados digitales descargables mensuales que puedes compartir libremente en todas tus redes sociales. Todos los datos se basan en métricas reales verificadas y auditadas de tu aporte ambiental genuino. Puedes descargarlos en PDF o JPG cuando lo desees. Transparencia total de impacto.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO FINAL -->
+    <section id="contacto">
+        <div class="container">
+            <div class="section-title">
+                <h2>Ponte en Contacto Hoy Mismo</h2>
+                <p>¿Preguntas adicionales, sugerencias valiosas o problemas específicos? Estamos aquí para ayudarte completamente 24/7. Múltiples canales de contacto disponibles para tu máxima comodidad y conveniencia.</p>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2.5rem; max-width: 1200px; margin: 0 auto;">
+                <div style="text-align: center; padding: 3rem; background: var(--card-bg); border: 1px solid var(--border); border-radius: 15px; transition: all 0.3s; cursor: pointer;" onmouseover="this.style.borderColor=getComputedStyle(document.documentElement).getPropertyValue('--primary'); this.style.boxShadow='0 0 40px rgba(0,255,178,0.2)'" onmouseout="this.style.borderColor='rgba(0,255,178,0.2)'; this.style.boxShadow=''">
+                    <div style="font-size: 3.5rem; margin-bottom: 1.5rem;">📞</div>
+                    <h3 style="color: var(--primary); margin-bottom: 0.8rem; font-weight: 700; font-size: 1.3rem;">Teléfono</h3>
+                    <p style="color: var(--text-gray); font-size: 1rem;">+591 74074302</p>
+                    <p style="color: var(--text-gray); font-size: 0.85rem; margin-top: 0.8rem;">Lunes a Sábado<br>8:00 AM - 6:00 PM</p>
+                </div>
+                <div style="text-align: center; padding: 3rem; background: var(--card-bg); border: 1px solid var(--border); border-radius: 15px; transition: all 0.3s; cursor: pointer;" onmouseover="this.style.borderColor=getComputedStyle(document.documentElement).getPropertyValue('--primary'); this.style.boxShadow='0 0 40px rgba(0,255,178,0.2)'" onmouseout="this.style.borderColor='rgba(0,255,178,0.2)'; this.style.boxShadow=''">
+                    <div style="font-size: 3.5rem; margin-bottom: 1.5rem;">💬</div>
+                    <h3 style="color: var(--primary); margin-bottom: 0.8rem; font-weight: 700; font-size: 1.3rem;">WhatsApp</h3>
+                    <p style="color: var(--text-gray); font-size: 1rem;">Chat en vivo</p>
+                    <p style="color: var(--text-gray); font-size: 0.85rem; margin-top: 0.8rem;">Disponible 24/7<br>Respuesta en minutos</p>
+                </div>
+                <div style="text-align: center; padding: 3rem; background: var(--card-bg); border: 1px solid var(--border); border-radius: 15px; transition: all 0.3s; cursor: pointer;" onmouseover="this.style.borderColor=getComputedStyle(document.documentElement).getPropertyValue('--primary'); this.style.boxShadow='0 0 40px rgba(0,255,178,0.2)'" onmouseout="this.style.borderColor='rgba(0,255,178,0.2)'; this.style.boxShadow=''">
+                    <div style="font-size: 3.5rem; margin-bottom: 1.5rem;">📧</div>
+                    <h3 style="color: var(--primary); margin-bottom: 0.8rem; font-weight: 700; font-size: 1.3rem;">Email</h3>
+                    <p style="color: var(--text-gray); font-size: 1rem;">info@ecoflow.bo</p>
+                    <p style="color: var(--text-gray); font-size: 0.85rem; margin-top: 0.8rem;">Envía tus preguntas<br>Respuesta en 24 horas</p>
+                </div>
+                <div style="text-align: center; padding: 3rem; background: var(--card-bg); border: 1px solid var(--border); border-radius: 15px; transition: all 0.3s; cursor: pointer;" onmouseover="this.style.borderColor=getComputedStyle(document.documentElement).getPropertyValue('--primary'); this.style.boxShadow='0 0 40px rgba(0,255,178,0.2)'" onmouseout="this.style.borderColor='rgba(0,255,178,0.2)'; this.style.boxShadow=''">
+                    <div style="font-size: 3.5rem; margin-bottom: 1.5rem;">📍</div>
+                    <h3 style="color: var(--primary); margin-bottom: 0.8rem; font-weight: 700; font-size: 1.3rem;">Ubicación</h3>
+                    <p style="color: var(--text-gray); font-size: 1rem;">La Paz, Bolivia</p>
+                    <p style="color: var(--text-gray); font-size: 0.85rem; margin-top: 0.8rem;">Visita nuestras<br>instalaciones principales</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER MEGAEXTENSIVO -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Sobre EcoFlow</h4>
+                    <a href="#">Quiénes Somos</a>
+                    <a href="#">Nuestra Misión</a>
+                    <a href="#">Nuestra Visión</a>
+                    <a href="#">Nuestro Equipo</a>
+                    <a href="#">Carreras y Oportunidades</a>
+                    <a href="#">Sostenibilidad Empresarial</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <a href="#">Recolección Residencial</a>
+                    <a href="#">Reciclaje Profesional</a>
+                    <a href="#">Venta Materiales</a>
+                    <a href="#">Certificación Eco</a>
+                    <a href="#">Consultoría Ambiental</a>
+                    <a href="#">Programas Corporativos</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos Educativos</h4>
+                    <a href="#">Blog Ambiental</a>
+                    <a href="#">Guías Prácticas</a>
+                    <a href="#">Calculadora Impacto</a>
+                    <a href="#">Documentos PDF</a>
+                    <a href="#">Webinars Gratuitos</a>
+                    <a href="#">Casos de Éxito</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Soporte al Cliente</h4>
+                    <a href="#">Centro de Ayuda</a>
+                    <a href="#">WhatsApp 24/7</a>
+                    <a href="#">Email Contacto</a>
+                    <a href="#">Estado Servicio</a>
+                    <a href="#">Reportar Problema</a>
+                    <a href="#">Enviar Sugerencia</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal e Información</h4>
+                    <a href="#">Términos y Condiciones</a>
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Política de Cookies</a>
+                    <a href="#">Disclaimer Legal</a>
+                    <a href="#">Certificaciones</a>
+                    <a href="#">Auditoría Anual</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EcoFlow Bolivia. Todos los derechos reservados internacionalmente. | Haciendo el planeta más verde y sostenible, un reciclaje responsable a la vez. 💚♻️🌍 | Síguenos en todas nuestras redes sociales | Hecho con pasión por el ambiente en La Paz, Bolivia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP BUTTON FINAL -->
+    <button class="whatsapp-button" onclick="toggleWhatsappPopup()">💬</button>
+
+    <!-- WHATSAPP POPUP FINAL -->
+    <div class="whatsapp-popup" id="whatsappPopup">
+        <div class="popup-header">
+            <h3>¿Hablamos Ahora?</h3>
+            <button class="close-btn" onclick="toggleWhatsappPopup()">✕</button>
+        </div>
+        <p class="popup-text">Escribe tu pregunta o mensaje y nos conectamos al instante. Respuesta garantizada en minutos. ¡Estamos aquí para ayudarte completamente!</p>
+        <input type="text" class="popup-input" id="msgInput" placeholder="Tu pregunta o mensaje específico...">
+        <button class="btn" style="width: 100%; padding: 1rem;" onclick="sendWhatsappMsg()">Enviar a WhatsApp →</button>
+    </div>
+
+    <script>
+        // Carrusel de imágenes MEGA
+        let slideIdx = 0;
+
+        function nextSlideFunc() {
+            slideIdx++;
+            displaySlide();
+        }
+
+        function prevSlideFunc() {
+            slideIdx--;
+            displaySlide();
+        }
+
+        function goToSlide(n) {
+            slideIdx = n;
+            displaySlide();
+        }
+
+        function displaySlide() {
+            const slides = document.querySelectorAll('.carousel-slide');
+            const dots = document.querySelectorAll('.dot');
+            
+            if (slideIdx >= slides.length) slideIdx = 0;
+            if (slideIdx < 0) slideIdx = slides.length - 1;
+            
+            slides.forEach(s => s.classList.remove('active'));
+            dots.forEach(d => d.classList.remove('active'));
+            
+            slides[slideIdx].classList.add('active');
+            dots[slideIdx].classList.add('active');
+        }
+
+        // Auto carrusel cada 8 segundos
+        setInterval(() => {
+            slideIdx++;
+            displaySlide();
+        }, 8000);
+
+        // WhatsApp popup
+        function toggleWhatsappPopup() {
+            document.getElementById('whatsappPopup').classList.toggle('show');
+        }
+
+        function sendWhatsappMsg() {
+            const msg = document.getElementById('msgInput').value || 'Hola EcoFlow, quiero información detallada sobre los servicios de recolección y reciclaje.';
+            window.open(`https://wa.me/+59174074302?text=${encodeURIComponent(msg)}`, '_blank');
+            document.getElementById('msgInput').value = '';
+            toggleWhatsappPopup();
+        }
+
+        // FAQ expandible
+        function toggleFAQItem(element) {
+            const parent = element.parentElement;
+            parent.classList.toggle('open');
+        }
+
+        // Scroll suave
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Enter en WhatsApp
+        document.getElementById('msgInput')?.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') sendWhatsappMsg();
+        });
+    </script>
+</body>
+</html>
